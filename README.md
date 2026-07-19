@@ -14,5 +14,3 @@ With the environment set up, apply the structural updates to your local database
 followed by python3 manage.py migrate.
 Once the tables are successfully built, run python3 manage.py createsuperuser to create your administrator account credentials.
 Finally, spin up the local development engine using python3 manage.py runserver.
-With the server active, you can interact with the browsable API framework at [http://127.0.0.1:8000/api/tasks/](http://127.0.0.1:8000/api/tasks/)
-or access your database administration dashboard at [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/).
